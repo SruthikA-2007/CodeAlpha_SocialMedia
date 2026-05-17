@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm animate-up">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="fw-bold mb-4 text-center">Edit Profile</h2>
+                <form action="/profile/edit/<%= userProfile.username %>" method="POST">
+                    <div class="mb-4">
+                        <label for="profilePicture" class="form-label fw-bold">Profile Picture URL</label>
+                        <input type="text" class="form-control" id="profilePicture" name="profilePicture" 
+                               value="<%= userProfile.profilePicture %>" placeholder="https://example.com/photo.jpg">
+                        <div class="form-text">Paste a link to your image (e.g., from Unsplash or Imgur).</div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="bio" class="form-label fw-bold">Bio</label>
+                        <textarea class="form-control" id="bio" name="bio" rows="4" 
+                                  placeholder="Tell us something about yourself..."><%= userProfile.bio %></textarea>
+                    </div>
+
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                        <a href="/profile/<%= userProfile.username %>" class="btn btn-light fw-bold px-4">Cancel</a>
+                        <button type="submit" class="btn btn-primary fw-bold px-4">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<%- include('partials/footer') %>

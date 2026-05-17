@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "testuser",
+      "email": "test@example.com",
+      "password": "$2b$10$3GxgVZvpNnu1ubfEaY0MJ.k9SpbM3Xjj6VimolRnEjbSLyyrkQi6u",
+      "_id": "jn33jgl6l",
+      "createdAt": "2026-05-17T06:15:45.256Z",
+      "bio": "Hello! I am new here.",
+      "profilePicture": "https://ui-avatars.com/api/?background=random",
+      "followers": [],
+      "following": []
+    },
+    {
+      "username": "Sruthika",
+      "email": "sruthiks2007@gmail.com",
+      "password": "$2b$10$OSc3mJXUfBx2hFkw3mfItO4E6K0I21JXkHsKhY/sTKi.dIa7dV4cy",
+      "_id": "s1ah56whb",
+      "createdAt": "2026-05-17T06:23:41.989Z",
+      "bio": "Hello! I am new here.",
+      "profilePicture": "https://images.stockcake.com/public/4/2/1/4211c73e-28bc-4230-b33f-468918ce7069_large/cosmic-galaxy-view-stockcake.jpg",
+      "followers": [],
+      "following": []
+    }
+  ],
+  "posts": [],
+  "comments": []
+}

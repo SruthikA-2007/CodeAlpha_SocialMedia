@@ -1,0 +1,45 @@
+<%- include('partials/header') %>
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card post-card animate-up">
+            <div class="card-body p-4 p-md-5">
+                <div class="d-flex align-items-center mb-4">
+                    <div class="avatar me-3 bg-primary text-white">
+                        <i class="fas fa-pen"></i>
+                    </div>
+                    <h2 class="fw-bold mb-0">Create Post</h2>
+                </div>
+                
+                <form action="/create" method="POST">
+                    <div class="mb-3">
+                        <label for="imageUrl" class="form-label fw-semibold text-muted">Image URL (Optional)</label>
+                        <input type="text" class="form-control" id="imageUrl" name="imageUrl" 
+                               placeholder="Paste a link to an image...">
+                    </div>
+                    <div class="mb-4">
+                        <label for="content" class="form-label fw-semibold text-muted">What's happening?</label>
+                        <textarea class="form-control" id="content" name="content" rows="6" 
+                                  placeholder="Share your thoughts with the community..." required></textarea>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="text-muted small">Your post will be visible to everyone on the feed.</span>
+                        <div>
+                            <a href="/" class="btn btn-link text-muted me-2 text-decoration-none">Cancel</a>
+                            <button type="submit" class="btn btn-primary px-4 fw-bold">Post Now</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="mt-4 p-3 bg-light rounded-3 border">
+            <h6 class="fw-bold"><i class="fas fa-lightbulb text-warning me-2"></i>Posting Tips:</h6>
+            <ul class="small text-muted mb-0">
+                <li>Be respectful and kind to others.</li>
+                <li>Share interesting stories or questions.</li>
+                <li>Use clear language so everyone can understand.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<%- include('partials/footer') %>
