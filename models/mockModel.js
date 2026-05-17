@@ -92,6 +92,24 @@ function populateItem(item, db, pathConfig) {
     }
 }
 
+function augmentArrays(obj) {
+    for (const key of Object.keys(obj)) {
+        if (Array.isArray(obj[key])) {
+            const arr = obj[key];
+            if (!arr.pull) {
+                arr.pull = function(element) {
+                    const strEl = element ? element.toString() : '';
+                    const index = this.findIndex(x => x && x.toString() === strEl);
+                    if (index > -1) {
+                        this.splice(index, 1);
+                    }
+                    return this;
+                };
+            }
+        }
+    }
+}
+
 function createMockModel(collectionName) {
     const pluralName = collectionName.toLowerCase() + 's';
 
@@ -113,6 +131,7 @@ function createMockModel(collectionName) {
                 if (!this.likes) this.likes = [];
                 if (!this.comments) this.comments = [];
             }
+            augmentArrays(this);
         }
 
         async save() {
